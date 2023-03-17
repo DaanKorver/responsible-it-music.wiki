@@ -28,3 +28,8 @@ De rij representeert wanneer een bepaald geluid afgespeeld moet worden.
 ```
 
 Ik heb met Erik besproken of dit een goed idee was en hij vond het een gave oplossing. Later gaan we kijken of we met dit idee kunnen stoeien om de API zo om te schrijven zodat de response zo gevoerd kan worden aan de sampler.
+
+## Week 2
+
+Na in week 1 een simpele sampler te maken in Vanilla JS, ben ik in deze week bezig geweest met het omschrijven naar SvelteKit. Dit helpt bij het schalen van het projecten omdat we gemakkelijk de code kunnen splitten doormiddel van components en andere files. Daarnaast is het handig om een UI framework te gebruik voor de Developer Experience.
+
