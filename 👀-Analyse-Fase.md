@@ -14,7 +14,14 @@ Ik heb een aantal voorbeelden gevonden waar ik voorbeeld aan kon nemen.
 [Auxy](https://auxy.co/)  
 [MelodyJS](https://melodyjs.surge.sh/studio)  
 
+Daarnaast heb ik ook gekeken naar een paar apps uit de appstore waarbij ik screenshots heb gemaakt van de UI.
+
+
+
 Al gauw had ik het idee voor een simpele sampler. Het was ook belangrijk dat het werkte en de UI simpel is en makkelijk te begrijpen. Ik ben daarom wat voorbeelden gaan schetsen die dit in gedachte had en ben vervolgens ideeen op papier gaan zetten.
 
+![IMG_9468](https://user-images.githubusercontent.com/30351629/230490904-00f724a4-be37-4edc-9ef9-271ebdb11c0b.jpeg)
+![IMG_9467](https://user-images.githubusercontent.com/30351629/230490914-1512efc7-4b2f-4257-8a10-69c9b07ae4df.jpeg)
+![IMG_9466](https://user-images.githubusercontent.com/30351629/230490918-3696b19c-2859-49c1-96ad-1581c5263388.jpeg)
 
 
