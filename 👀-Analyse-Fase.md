@@ -22,6 +22,12 @@ Daarnaast heb ik ook gekeken naar een paar apps uit de appstore waarbij ik scree
 
 Al gauw had ik het idee voor een simpele sampler. Het was ook belangrijk dat het werkte en de UI simpel is en makkelijk te begrijpen. Ik ben daarom wat voorbeelden gaan schetsen die dit in gedachte had en ben vervolgens ideeen op papier gaan zetten.
 
+## Planning
+Omdat ik na de ontwerp fase ongeveer wist wat ik moest gaan bouwen heb ik voor mezelf een kleine mini planning gemaakt binnen mijn schetsboekje waarbij ik mijn voortgang bijhield
+
+![image](https://user-images.githubusercontent.com/30351629/230572151-ed11dfe4-953a-44d5-b769-d4545acde847.png)
+
+
 
 
 
